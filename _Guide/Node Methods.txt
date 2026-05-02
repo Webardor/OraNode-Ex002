@@ -1,0 +1,54 @@
+
+1.Initialize your Node.js project: Open your terminal in the project directory and run:
+
+dir of project>npm init -y
+
+2.Install the required dependencies: After initializing the project, install the required packages
+
+dir of project>npm install express oracledb cors
+
+3.Install cors: Run the following command to install the cors package:
+
+dir of project>npm install cors
+
+=========
+create db_config.ini file like below
+[oracle]
+user = scott
+password = tiger
+connectString = igmserver
+host = 192.168.10.5
+port = 1521
+=============
+4.To read the .ini file in your Node.js app, you can use a library like ini to parse the file and extract the values.First, install the ini package:
+
+dir of project>npm install ini
+=============
+npm install dotenv
+
+===============
+Uninstall the Existing oracledb Module:
+npm uninstall oracledb
+
+Install oracledb Version 5:
+npm install oracledb@5
+=============
+Install http-server globally (if not installed)
+dir of project>npm install -g http-server
+Start the server
+dir of project>http-server -p 5500
+==============
+Run the following command to install dotenv:
+npm install dotenv
+Run the following command to install winston:
+npm install Winston
+npm install helmet
+npm install winston-daily-rotate-file
+
+
+npm install dotenv Winston helmet winston-daily-rotate-file
+
+
+
+
+

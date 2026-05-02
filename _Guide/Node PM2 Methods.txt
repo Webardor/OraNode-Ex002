@@ -1,0 +1,25 @@
+Use a Process Manager Like PM2
+=================================
+npm install -g pm2
+---------------------------------
+Starting Multiple APIs with PM2:
+Go to the folder where your API is located and run:
+===================================================
+pm2 start server.js --name "EmployeeAPI" --watch -- 3001
+pm2 start server.js --name "DepartmentAPI" --watch -- 3002
+pm2 start server.js --name "FinanceAPI" --watch -- 3003
+---------------------------------------------------------
+pm2 list
+pm2 stop all
+pm2 restart all
+--------------------------
+Command	Description
+pm2 list	Shows all running/stopped processes.
+pm2 restart all	Restarts all processes.
+pm2 stop all	Stops all running processes.
+pm2 delete all	Deletes all processes from PM2.
+==================================================================
+
+
+
+

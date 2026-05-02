@@ -1,0 +1,5 @@
+
+ >npm i -g crete-react-app
+
+ >npx create-react-app my-app
+

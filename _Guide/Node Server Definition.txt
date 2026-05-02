@@ -1,0 +1,12 @@
+The Node.js server that uses Express to create a REST API. It reads database credentials from an INI file (db_config.ini) and connects to an Oracle Database using the oracledb package.
+==============================================================================
+const express = require('express');  // Express framework to create APIs
+const oracledb = require('oracledb'); // Oracle Database driver
+const cors = require('cors');         // Handles cross-origin requests (CORS)
+const fs = require('fs');             // File system module to read files
+const ini = require('ini');           // Parses INI configuration files
+===============================================================================
+express → Creates the API.
+oracledb → Connects to Oracle Database.
+cors → Enables Cross-Origin Resource Sharing (useful if frontend and backend are separate).
+fs & ini → Read database credentials from a configuration file (db_config.ini).

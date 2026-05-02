@@ -1,0 +1,80 @@
+http://localhost:3000/api/gate-passes/all
+http://localhost:3000/api/gate-passes/all?page=1&limit=50
+===
+http://localhost:3000/api/gatePass/all?page=1&limit=50
+http://localhost:3000/api/gatePass/all?page=1&limit=50
+
+===========================================================
+ye address kia kahlta hy. http://localhost:3000/api/gate-passes/all 
+nechay deyhoe har chez k baray mn samjain aur batain ke kam karta hy
+http
+localhost
+3000
+api
+gate-passes
+all
+===========================================================
+i have folder like curst_conrollers\vessels in this folder create controllers like below  for below SQL of VESSELS_MAST
+createVesselController.js
+deleteVesselController.js
+getAllVesselController.js
+getSingleVesselController.js
+updateVesselController.js
+
+SELECT 
+    VES_ID, 
+    VES_NAME, 
+    VES_SERVICE, 
+    VES_USERID, 
+    VES_LINE, 
+    VES_FLAG, 
+    VES_GEARED, 
+    VES_BEAM, 
+    VES_LENGTH, 
+    VES_CREATED
+FROM VESSELS_MAST;
+
+-----------------------
+
+createVesselDetlController.js
+deleteVesselDetlController.js
+getAllVesselDetlController.js
+getSingleVesselDetlController.js
+updateVesselDetlController.js
+
+SELECT 
+    VES_ID, 
+    VOYAGE, 
+    VES_DIRECTION, 
+    VES_STATUS, 
+    VES_ETA, 
+    VES_ETD, 
+    VES_CLS, 
+    VES_GMNO, 
+    VES_GMDATE, 
+    VES_USERID, 
+    LOC_VOYAGE, 
+    START_INDEX, 
+    START_SHEET, 
+    VES_CODE, 
+    VES_SERV, 
+    VES_OPERATOR, 
+    VES_REM, 
+    CREATED_ON, 
+    VES_TERMINAL, 
+    VES_ACTIVE, 
+    VES_IGMNO, 
+    VES_IGMDATE, 
+    VES_VIR, 
+    PORT_OF_CALL_ID, 
+    NEXT_PORT_ID, 
+    TRADE_LANE_ID, 
+    EX_PORT_ID, 
+    VES_ETA_TIME, 
+    VES_ETD_TIME, 
+    VES_ROE, 
+    VES_VOYAGELINE, 
+    VES_MISLINE, 
+    VES_TCLVOYAGE, 
+    VES_APLVOYAGE
+FROM VESSELS_DETL;

@@ -1,0 +1,37 @@
+
+
+Step-by-Step Solution:
+
+Create an Empty Directory:
+Navigate to the OraNode001-Project directory.
+Create a new, empty directory named frontend.
+Navigate to the new directory:
+cd frontend
+
+Run Vite:
+frontend> npm create vite@latest . -- --template react
+
+Follow the prompts:
+Vite will ask you a few questions. Answer them as needed.
+
+Install Dependencies:
+frontend> npm install
+
+Start the Development Server:
+frontend> npm run dev
+
+
+frontend> npm run dev -- --host
+
+frontend>npm install styled-components
+
+frontend> npm install @mui/icons-material
+
+npm uninstall @mui/icons-material
+npm install @mui/icons-material@latest
+
+to stop
+taskkill /F /IM node.exe
+
+
+
