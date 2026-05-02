@@ -24,5 +24,5 @@ async function startServer() {
     console.error('❌ Server failed to start:', err);
   }
 }
-
+console.log("Galti ho gayi!");
 startServer();
